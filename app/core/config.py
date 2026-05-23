@@ -1,0 +1,1 @@
+DATABASE_URL = "postgresql://postgres:manager@localhost/fastapicrud_project"
